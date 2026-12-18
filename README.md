@@ -92,4 +92,4 @@ React app that fires a configurable number of requests at any endpoint.
 </tr>
 </table>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=100&section=footer" alt="" />
+<img width="100%" src="./assets/footer.svg" alt="Let's build something together — open to full-time, freelance and open-source work" />
