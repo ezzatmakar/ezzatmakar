@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=180&section=header&text=Ezzat%20Makar&fontSize=48&fontColor=FFFFFF&desc=Full-Stack%20Engineer%20%C2%B7%20APIs%20%C2%B7%20Distributed%20Systems&descAlignY=62&animation=fadeIn" alt="Ezzat Makar — Full-Stack Engineer, APIs, Distributed Systems" />
+<img width="100%" src="./assets/header.svg" alt="Ezzat Makar — Full-Stack Engineer, APIs, Distributed Systems" />
 
 <div align="center">
 

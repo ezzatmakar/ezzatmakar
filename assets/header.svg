@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Ezzat Makar</title>
+  <desc id="d">Full-Stack Engineer building APIs and distributed systems. Animated network of connected service nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140B2E"/>
+      <stop offset="0.55" stop-color="#0F1530"/>
+      <stop offset="1" stop-color="#0A1A3A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="20"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .edge { stroke: #8B9CF7; stroke-opacity: 0.25; stroke-width: 1.5; fill: none; }
+      .node { fill: #0F1530; stroke: url(#accent); stroke-width: 2; }
+      .core { fill: #A78BFA; }
+      .lbl  { fill: #CBD5E1; font-size: 13px; }
+      .pulse { fill: #60A5FA; }
+      .ring { fill: none; stroke: #A78BFA; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ring 2.8s ease-out infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .fade { animation: fade 0.9s ease-out both; }
+      .f2 { animation-delay: 0.25s; } .f3 { animation-delay: 0.5s; } .f4 { animation-delay: 0.75s; }
+      @keyframes ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.6); opacity: 0; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) {
+        .ring, .cursor, .pulse { animation: none; display: none; }
+        .fade { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+
+    <!-- service graph -->
+    <g>
+      <path id="e1" class="edge" d="M760 90 L900 160"/>
+      <path id="e2" class="edge" d="M900 160 L1060 95"/>
+      <path id="e3" class="edge" d="M900 160 L1050 240"/>
+      <path id="e4" class="edge" d="M760 90 L780 240"/>
+      <path id="e5" class="edge" d="M780 240 L900 160"/>
+      <path id="e6" class="edge" d="M1060 95 L1050 240"/>
+
+      <circle class="pulse" r="4"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
+      <circle class="pulse" r="4"><animateMotion dur="2.8s" begin="-0.6s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+      <circle class="pulse" r="4"><animateMotion dur="3.2s" begin="-1.1s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+      <circle class="pulse" r="4"><animateMotion dur="2.6s" begin="-0.3s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle>
+      <circle class="pulse" r="4"><animateMotion dur="3.6s" begin="-1.5s" repeatCount="indefinite"><mpath href="#e6"/></animateMotion></circle>
+
+      <circle class="ring" cx="900" cy="160" r="26"/>
+      <g class="mono lbl" text-anchor="middle">
+        <circle class="node" cx="900" cy="160" r="26"/><circle class="core" cx="900" cy="160" r="7"/>
+        <text x="900" y="207">api</text>
+        <circle class="node" cx="760" cy="90" r="18"/><text x="760" y="62">web</text>
+        <circle class="node" cx="1060" cy="95" r="18"/><text x="1060" y="67">queue</text>
+        <circle class="node" cx="1050" cy="240" r="18"/><text x="1050" y="282">postgres</text>
+        <circle class="node" cx="780" cy="240" r="18"/><text x="780" y="282">redis</text>
+      </g>
+    </g>
+
+    <!-- text -->
+    <text class="mono fade" x="64" y="98" font-size="18" fill="#4ADE80">~/ezzat $ whoami<tspan class="cursor" fill="#4ADE80"> ▍</tspan></text>
+    <text class="sans fade f2" x="62" y="168" font-size="64" font-weight="800" fill="#FFFFFF" letter-spacing="-1.5">Ezzat Makar</text>
+    <text class="sans fade f3" x="64" y="210" font-size="24" font-weight="600" fill="url(#accent)">Full-Stack Engineer · APIs · Distributed Systems</text>
+    <text class="mono fade f4" x="64" y="256" font-size="15" fill="#94A3B8">PHP · Laravel · Node.js · NestJS · React · Next.js</text>
+  </g>
+</svg>
