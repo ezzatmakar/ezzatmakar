@@ -164,4 +164,4 @@ React app that fires a configurable number of requests at any endpoint.
 </tr>
 </table>
 
-<img width="100%" src="./assets/footer.svg" alt="Let's build something together — open to full-time, freelance and open-source work" />
+<img width="100%" src="./assets/footer.svg" alt="Let's build together — open to full-time, freelance and open-source work" />

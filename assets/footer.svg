@@ -1,64 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="t d">
-  <title id="t">Let's build something together</title>
-  <desc id="d">Footer: an HTTP 200 OK reply saying Ezzat is open to full-time, freelance and open-source work, with an animated connection between "you" and "ezzat".</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t d">
+  <title id="t">Let's build together</title>
+  <desc id="d">Footer: Ezzat is open to full-time, freelance and open-source work. Animated connection between "you" and "ezzat".</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A1A3A"/>
-      <stop offset="0.45" stop-color="#0F1530"/>
-      <stop offset="1" stop-color="#140B2E"/>
+      <stop offset="0" stop-color="#140B2E"/>
+      <stop offset="0.55" stop-color="#0F1530"/>
+      <stop offset="1" stop-color="#0A1A3A"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#A78BFA"/>
       <stop offset="1" stop-color="#60A5FA"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.4">
-      <stop offset="0" stop-color="#2563EB" stop-opacity="0.3"/>
-      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.8" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
     </pattern>
-    <clipPath id="card"><rect width="1200" height="180" rx="20"/></clipPath>
+    <clipPath id="card"><rect width="1200" height="240" rx="20"/></clipPath>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      .edge { stroke: #8B9CF7; stroke-opacity: 0.3; stroke-width: 1.5; stroke-dasharray: 6 6; fill: none; animation: flow 1.2s linear infinite; }
+      .edge { stroke: #8B9CF7; stroke-opacity: 0.25; stroke-width: 1.5; fill: none; }
       .node { fill: #0F1530; stroke: url(#accent); stroke-width: 2; }
+      .core { fill: #A78BFA; }
       .lbl  { fill: #CBD5E1; font-size: 13px; }
       .pulse { fill: #60A5FA; }
-      .ring { fill: none; stroke: #60A5FA; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ring 2.8s ease-out infinite; }
-      .live { animation: blink 1.6s ease-in-out infinite; }
-      @keyframes flow { to { stroke-dashoffset: -12; } }
-      @keyframes ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.4); opacity: 0; } }
-      @keyframes blink { 50% { opacity: 0.25; } }
+      .ring { fill: none; stroke: #A78BFA; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ring 2.8s ease-out infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .live { animation: live 1.6s ease-in-out infinite; }
+      .fade { animation: fade 0.9s ease-out both; }
+      .f2 { animation-delay: 0.25s; } .f3 { animation-delay: 0.5s; } .f4 { animation-delay: 0.75s; }
+      @keyframes ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.6); opacity: 0; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes live { 50% { opacity: 0.25; } }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
       @media (prefers-reduced-motion: reduce) {
-        .edge, .ring, .live { animation: none; }
-        .ring, .pulse { display: none; }
+        .ring, .cursor, .pulse { animation: none; display: none; }
+        .live, .fade { animation: none; opacity: 1; }
       }
     </style>
   </defs>
 
   <g clip-path="url(#card)">
-    <rect width="1200" height="180" fill="url(#bg)"/>
-    <rect width="1200" height="180" fill="url(#grid)"/>
-    <rect width="1200" height="180" fill="url(#glow)"/>
-
-    <!-- text -->
-    <text class="mono" x="64" y="58" font-size="16" fill="#4ADE80">~/ezzat $ curl -X POST /collaborate</text>
-    <text class="sans" x="62" y="104" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="-0.8">Let's build something <tspan fill="url(#accent)">together.</tspan></text>
-    <circle class="live" cx="70" cy="135" r="5" fill="#4ADE80"/>
-    <text class="mono" x="84" y="140" font-size="14" fill="#94A3B8"><tspan fill="#4ADE80">200 OK</tspan> · open to full-time, freelance &amp; open source</text>
+    <rect width="1200" height="240" fill="url(#bg)"/>
+    <rect width="1200" height="240" fill="url(#grid)"/>
+    <rect width="1200" height="240" fill="url(#glow)"/>
 
     <!-- you ⇄ ezzat -->
-    <path id="link" class="edge" d="M860 90 C 930 40, 1010 40, 1080 90"/>
-    <path id="back" d="M1080 90 C 1010 140, 930 140, 860 90" class="edge"/>
-    <circle class="pulse" r="4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#link"/></animateMotion></circle>
-    <circle class="pulse" r="4" fill="#A78BFA"><animateMotion dur="2.2s" begin="-1.1s" repeatCount="indefinite"><mpath href="#back"/></animateMotion></circle>
+    <path id="link" class="edge" d="M800 120 C 870 60, 990 60, 1060 120"/>
+    <path id="back" class="edge" d="M1060 120 C 990 180, 870 180, 800 120"/>
+    <circle class="pulse" r="4"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#link"/></animateMotion></circle>
+    <circle class="pulse" r="4"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#back"/></animateMotion></circle>
 
+    <circle class="ring" cx="1060" cy="120" r="26"/>
     <g class="mono lbl" text-anchor="middle">
-      <circle class="node" cx="860" cy="90" r="20"/><text x="860" y="95">you</text>
-      <circle class="ring" cx="1080" cy="90" r="24"/>
-      <circle class="node" cx="1080" cy="90" r="24"/><text x="1080" y="95">ezzat</text>
+      <circle class="node" cx="800" cy="120" r="18"/><text x="800" y="166">you</text>
+      <circle class="node" cx="1060" cy="120" r="26"/><circle class="core" cx="1060" cy="120" r="7"/>
+      <text x="1060" y="172">ezzat</text>
+    </g>
+
+    <!-- text -->
+    <text class="mono fade" x="64" y="62" font-size="18" fill="#4ADE80">~/ezzat $ curl -X POST /collaborate<tspan class="cursor"> ▍</tspan></text>
+    <text class="sans fade f2" x="62" y="118" font-size="44" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Let's build together.</text>
+    <text class="sans fade f3" x="64" y="156" font-size="22" font-weight="600" fill="url(#accent)">Open to full-time · freelance · open source</text>
+    <g class="fade f4">
+      <circle class="live" cx="69" cy="191" r="4.5" fill="#4ADE80"/>
+      <text class="mono" x="82" y="196" font-size="13" fill="#94A3B8"><tspan fill="#4ADE80">200 OK</tspan> · ezzatmakar.vercel.app · <tspan fill="#CBD5E1">ezzatmakar93@gmail.com</tspan></text>
     </g>
   </g>
 </svg>
