@@ -76,6 +76,6 @@
     <text class="mono fade" x="64" y="98" font-size="18" fill="#4ADE80">~/ezzat $ whoami<tspan class="cursor" fill="#4ADE80"> ▍</tspan></text>
     <text class="sans fade f2" x="62" y="168" font-size="64" font-weight="800" fill="#FFFFFF" letter-spacing="-1.5">Ezzat Makar</text>
     <text class="sans fade f3" x="64" y="210" font-size="24" font-weight="600" fill="url(#accent)">Tech Lead @ MitchDesigns · Full-Stack Engineer</text>
-    <text class="mono fade f4" x="64" y="256" font-size="15" fill="#94A3B8">PHP · Laravel · Node.js · NestJS · React · Next.js</text>
+    <text class="mono fade f4" x="64" y="256" font-size="13" fill="#94A3B8">PHP · Laravel · Node.js · NestJS · React · Next.js · <tspan fill="#CBD5E1">APIs · Distributed Systems</tspan></text>
   </g>
 </svg>
