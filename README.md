@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/header.svg" alt="Ezzat Makar — Full-Stack Engineer, APIs, Distributed Systems" />
+<img width="100%" src="./assets/header.svg" alt="Ezzat Makar — Tech Lead at MitchDesigns, Full-Stack Engineer" />
 
 <div align="center">
 
