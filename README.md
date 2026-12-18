@@ -13,7 +13,7 @@
 <td width="50%" valign="top">
 
 ### Who I am
-Backend-first full-stack engineer. 3+ years, 20+ projects shipped. I design APIs, tune databases, and keep codebases clean as they scale.
+Tech Lead at MitchDesigns. Backend at heart, full-stack by trade. 8+ years designing APIs people enjoy using, making slow queries fast, and keeping code clean at scale.
 
 </td>
 <td width="50%" valign="top">
