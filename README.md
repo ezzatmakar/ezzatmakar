@@ -70,9 +70,81 @@ React app that fires a configurable number of requests at any endpoint.
 
 ## Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,symfony,nodejs,nestjs,express,ts,react,nextjs,vue,tailwind,mysql,postgres,mongodb,redis,docker&perline=8" alt="PHP, Laravel, Symfony, Node.js, NestJS, Express, TypeScript, React, Next.js, Vue, Tailwind, MySQL, PostgreSQL, MongoDB, Redis, Docker" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### Backend
+<img src="https://skillicons.dev/icons?i=php,laravel,symfony,nodejs,nestjs,express" height="40" alt="PHP, Laravel, Symfony, Node.js, NestJS, Express" />
+
+`REST` `OpenAPI / Swagger` `Auth` `Queues`
+
+</td>
+<td width="50%" valign="top">
+
+#### Frontend
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,tailwind" height="40" alt="JavaScript, TypeScript, React, Next.js, Vue, Nuxt, Tailwind" />
+
+`SSR / SSG` `State management` `Accessibility`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Mobile
+<img src="https://skillicons.dev/icons?i=flutter,dart" height="40" alt="Flutter, Dart" />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="40" alt="React Native" />
+
+`Cross-platform` `iOS & Android`
+
+</td>
+<td width="50%" valign="top">
+
+#### Data
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" height="40" alt="MySQL, PostgreSQL, MongoDB, Redis, SQLite" />
+
+`Query tuning` `Indexing` `Caching`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### DevOps
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,nginx,vercel,git" height="40" alt="Docker, GitHub Actions, Linux, Nginx, Vercel, Git" />
+
+`CI/CD` `Containers` `Deployments`
+
+</td>
+<td width="50%" valign="top">
+
+#### System design
+`Microservices` `Event-driven architecture` `Message queues` `Caching strategies` `Horizontal scaling` `API gateways` `SOLID & clean architecture`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### AI tools
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" />
+<img src="https://img.shields.io/badge/OpenCode-1E293B?style=for-the-badge" alt="OpenCode" />
+
+`Agent skills` `AI code review`
+
+</td>
+<td width="50%" valign="top">
+
+#### Learning now
+<img src="https://skillicons.dev/icons?i=rust,kubernetes,aws" height="40" alt="Rust, Kubernetes, AWS" />
+
+`Rust` `Kubernetes` `AWS`
+
+</td>
+</tr>
+</table>
 
 ## Activity
 
