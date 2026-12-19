@@ -42,22 +42,14 @@ Agent skills for Claude Code, Codex & OpenCode. Reviews PRs for security, perfor
 <td width="50%" valign="top">
 
 #### [terminal-setup](https://github.com/ezzatmakar/terminal-setup)
-macOS terminal: Hyper with session sidebar, Starship prompt, Claude Code status line, zsh. Tokyo Night + Nerd Font.
+macOS terminal: Hyper with session sidebar, zellij, Starship prompt, Claude Code status line, zsh. Monokai Pro + Dracula, Nerd Font.
 
 `JavaScript` `DX`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### [docker-laravel](https://github.com/ezzatmakar/docker-laravel)
-Dockerized Laravel development environment.
-
-`PHP` `Docker`
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 #### [queue-runner](https://github.com/ezzatmakar/queue-runner)
 React app that fires a configurable number of requests at any endpoint.
